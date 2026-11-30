@@ -81,7 +81,7 @@ The viewer takes its height from its parent element: give it one.
 
 | Property | Type | Default | Description |
 | --- | --- | --- | --- |
-| `uri` | `String` | | URI with a dwv `input` query parameter, for example `https://host/?input=https%3A%2F%2Fhost%2Fdata.dcm` |
+| `uri` | `String` | | URI with a dwv `input` query parameter, for example `https://host/?input=https%3A%2F%2Fhost%2Fdata.dcm` (Weasis manifests are not supported) |
 | `urls` | `String` | | White space separated list of data urls to load |
 | `load-from-window-location` | `Boolean` | `false` | Load the data given in the page url (`?input=...`) |
 | `show-legend` | `Boolean` | `false` | Show the footer legend (dwv and Vue.js versions) |
@@ -132,9 +132,7 @@ cp node_modules/dwv/dist/assets/workers/* <static-folder>/assets/workers/
 
 Unit tests use [Vitest](https://vitest.dev).
 
-This project was generated with [vite](https://vitejs.dev) version 5.2.0.
-
-For a detailed explanation on how things work, check out the [vite guide](https://vitejs.dev/guide/).
+The project is built with [Vite](https://vite.dev), see the [Vite guide](https://vite.dev/guide/).
 
 ## Steps to run the viewer from scratch
 
