@@ -1636,6 +1636,7 @@ __metadata:
     "@napi-rs/canvas": "npm:^1.2.1"
     "@vitejs/plugin-vue": "npm:^6.0.11"
     "@vitest/coverage-v8": "npm:^5.1.2"
+    "@vue/compiler-dom": "npm:^3.5.46"
     "@vue/test-utils": "npm:^2.6.0"
     dwv: "npm:0.37.0"
     eslint: "npm:^10.15.0"
@@ -2524,7 +2525,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/compiler-dom@npm:3.5.46":
+"@vue/compiler-dom@npm:3.5.46, @vue/compiler-dom@npm:^3.5.46":
   version: 3.5.46
   resolution: "@vue/compiler-dom@npm:3.5.46"
   dependencies:
